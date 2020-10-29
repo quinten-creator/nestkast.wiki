@@ -6,6 +6,10 @@ And where you can get the files from a cloud on the raspberry pi.
 short list 
 - raspberry pi
 - camera module
-- 
+- Pir sensor
+- solar panel
+- battery
+- Solar Controller PWM charge regulator
+- regulator module
 
 

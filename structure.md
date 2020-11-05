@@ -1,10 +1,10 @@
 the hardware structure consists of
 
-installing the camera
-Connecting the pir sensor
-inserting the USB flash drive
+- installing the camera
+- Connecting the pir sensor
+- inserting the USB flash drive
 
-# installing the camera
+## installing the camera
 
 1. make sure your raspberry pi is off
 2. locate the camera module port
@@ -13,3 +13,7 @@ inserting the USB flash drive
 5. now gently push down the plastic clip
 6. Now start your rasberry pi
 7. Now go to the main menu and on the raspberry pi configuration tool and enable the camera
+
+## connect the pir sensor 
+
+![](https://smartheadrobotix.com/assets/img/pir_wiring.png)

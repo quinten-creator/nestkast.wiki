@@ -9,3 +9,4 @@
 
 # power system
 
+[return to homepage](https://github.com/quinten-creator/nestkast/wiki)

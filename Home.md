@@ -4,12 +4,13 @@ And where you can get the files from a cloud on the raspberry pi.
 
 ## parts
 short list 
-- raspberry pi
-- camera module
-- Pir sensor
+- raspberry pi 4b
+- pi noir camera V2
+- Pir motion sensor
 - solar panel
 - battery
 - Solar Controller PWM charge regulator
 - regulator module
+
 
 

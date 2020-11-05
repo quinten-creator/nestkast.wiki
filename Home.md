@@ -12,5 +12,7 @@ short list
 - Solar Controller PWM charge regulator
 - regulator module
 
+[for more information about the components](https://github.com/quinten-creator/nestkast/wiki/Components)
+
 
 

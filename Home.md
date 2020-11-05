@@ -14,5 +14,12 @@ short list
 
 [for more information about the components](https://github.com/quinten-creator/nestkast/wiki/Components)
 
+## structure
+
+the hardware structure consists of
+- installing the camera
+- Connecting the pir sensor
+- inserting the USB flash drive
+
 
 

@@ -12,7 +12,7 @@ short list
 - Solar Controller PWM charge regulator
 - regulator module
 
-[for more information about the components](https://github.com/quinten-creator/nestkast/wiki/Components)
+[for more information about the components click here](https://github.com/quinten-creator/nestkast/wiki/Components)
 
 ## structure
 
@@ -21,5 +21,5 @@ the hardware structure consists of
 - Connecting the pir sensor
 - inserting the USB flash drive
 
-
+[for more information about the structure click here](https://github.com/quinten-creator/nestkast/wiki/structure)
 

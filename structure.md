@@ -17,3 +17,4 @@ the hardware structure consists of
 ## connect the pir sensor 
 
 ![](https://smartheadrobotix.com/assets/img/pir_wiring.png)
+![](https://components101.com/sites/default/files/component_pin/PIR-Sensor-Pinout.png)

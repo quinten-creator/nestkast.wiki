@@ -40,3 +40,9 @@ we use file sharing and owncloud so you can easily view and download your files 
 
 by using a wifi hotspot, you can easily add multiple devices to the Raspberry pi network
 
+
+
+## Script
+
+For the installation you can choose the easy version or the step by step version. The easy version uses a bash script that automatically installs the remaining software. For example, you only have to do a few small adjustments yourself on the command line. For the step by step version you have to do everything yourself on the command line.
+

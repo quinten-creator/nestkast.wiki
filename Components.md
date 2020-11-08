@@ -4,6 +4,8 @@ the raspberry pi is the heart of this project. raspbian OS is the operation syst
 
 ## specifications
 
+![](https://blog.seeedstudio.com/wp-content/uploads/2020/05/44671590483676_.pic_hd-1030x611.png)
+
 - Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
 - 2GB, 4GB or 8GB LPDDR4-3200 SDRAM (depending on model)
 - 2.4 GHz and 5.0 GHz IEEE 802.11ac wireless, Bluetooth 5.0, BLE

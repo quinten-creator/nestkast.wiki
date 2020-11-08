@@ -8,8 +8,11 @@ For the installation you can choose the easy version or the step by step version
 
 # step 1: Install Raspberry pi OS on SD card
 
+To flash the downloaded image onto your SD card we're going use Etcher, a simple, cross-platform SD card writer and validator. Once you have Etcher installed, start it up. To give Etcher access to your SD card, your system may prompt you to grant administrative privileges.
+
 To create a bootable balenaOS SD card, follow these steps:
 
 1.  Click Select image and find your Raspberry Pi OS image file.
 2.  If you haven't already done so, insert your SD card into your computer. Etcher will automatically detect it. If you have more than one SD card inserted, you will need to select the appropriate one.
 3.  Click the Flash! button.
+

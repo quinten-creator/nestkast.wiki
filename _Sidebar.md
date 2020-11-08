@@ -3,4 +3,4 @@
 
 - [structure](https://github.com/quinten-creator/nestkast/wiki/structure)
 
-- [installation](https://github.com/quinten-creator/nestkast/wiki/Instalation)
+- [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)

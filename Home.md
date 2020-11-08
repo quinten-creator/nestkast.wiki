@@ -32,7 +32,7 @@ the hardware structure consists of
 
 the program starts the camera by the pir sensor. if it is triggered, the camera will record for 5 minutes. if the bird is still in the bird's nest, it will film again for 5 minutes. this continues until the bird leaves. then the recording stops immediately. the recordings are then stored on a flash drive. 
 
-[for more information about the script click here](https://github.com/quinten-creator/nestkast/wiki/Installation#script)
+[for more information about the program click here](https://github.com/quinten-creator/nestkast/wiki/Installation#program)
 
 ## file sharing 
 

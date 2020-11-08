@@ -3,5 +3,6 @@
 
 ## - [structure](https://github.com/quinten-creator/nestkast/wiki/structure)
 ###  -  [installing the camera](https://github.com/quinten-creator/nestkast/wiki/structure#installing-the-camera)
+### [installation pir sensor](https://github.com/quinten-creator/nestkast/wiki/structure#connect-the-pir-sensor)
 
 ## - [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)

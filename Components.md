@@ -42,6 +42,27 @@ the raspberry pi NoIR camera has no infrared filter in the lens. this makes it p
 
 # pir motion sensor
 
+![](https://rassoft.net/rassoftshop/165-large_default/hc-sr501-pir-infared-sensor-pyroelectric-motion-sensor-detector-module-for-arduino.jpg)
+![](https://components101.com/sites/default/files/component_pin/PIR-Sensor-Pinout.png)
+
+the HC-SR501 has been used to detect if a bird is inside the birdhouse.
+
+### Features
+
+- Automatic infrared detection (LHI778 probe design)
+- Output goes high when objects enter the sensing range, and automatically returns to low when object leaves
+- Optional photosensitive control
+- Optional temperature compensation
+- Trigger mode jumper
+- Infrared technology (LHI778 probe design)
+- high sensitivity | high reliability
+- widely used especially for battery-powered products.
+- L: Non-repeatable / delay mode: sensor goes low after the delay, regardless of the presence of the object.
+- H: Repeatable: sensor stays high as long as any object is detected during the delay time.
+- Wide operating voltage range
+- Micro-amp power
+- Output high signal: easy to achieve docking with the various types of circuit.
+
 # power system
 
 [return to homepage](https://github.com/quinten-creator/nestkast/wiki)

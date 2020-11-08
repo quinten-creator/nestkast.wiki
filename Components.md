@@ -67,4 +67,7 @@ the HC-SR501 has been used to detect if a bird is inside the birdhouse.
 
 ![Schermafbeelding 2020-11-08 033842](https://user-images.githubusercontent.com/61277904/98455778-6daee200-2175-11eb-8002-c346d81c9791.png)
 
+### calculating operation time 
+
+
 [return to homepage](https://github.com/quinten-creator/nestkast/wiki)

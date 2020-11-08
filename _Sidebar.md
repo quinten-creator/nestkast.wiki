@@ -1,7 +1,7 @@
 # [home](https://github.com/quinten-creator/nestkast/wiki)
-- [components](https://github.com/quinten-creator/nestkast/wiki/Components)
+## - [components](https://github.com/quinten-creator/nestkast/wiki/Components)
 
-- [structure](https://github.com/quinten-creator/nestkast/wiki/structure)
- -  [installing the camera](https://github.com/quinten-creator/nestkast/wiki/structure#installing-the-camera)
+## - [structure](https://github.com/quinten-creator/nestkast/wiki/structure)
+###  -  [installing the camera](https://github.com/quinten-creator/nestkast/wiki/structure#installing-the-camera)
 
-- [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)
+## - [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)

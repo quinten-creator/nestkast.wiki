@@ -32,6 +32,8 @@ the hardware structure consists of
 
 the program starts the camera by the pir sensor. if it is triggered, the camera will record for 5 minutes. if the bird is still in the bird's nest, it will film again for 5 minutes. this continues until the bird leaves. then the recording stops immediately. the recordings are then stored on a flash drive. 
 
+[for more information about the script click here](https://github.com/quinten-creator/nestkast/wiki/Installation#script)
+
 ## file sharing 
 
 we use file sharing and owncloud so you can easily view and download your files from your hotspot. you can also easily add other users and choose what they can do with the videos.
@@ -46,3 +48,4 @@ by using a wifi hotspot, you can easily add multiple devices to the Raspberry pi
 
 For the installation you can choose the easy version or the step by step version. The easy version uses a bash script that automatically installs the remaining software. For example, you only have to do a few small adjustments yourself on the command line. For the step by step version you have to do everything yourself on the command line.
 
+[for more information about the script click here](https://github.com/quinten-creator/nestkast/wiki/Installation#script)

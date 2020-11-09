@@ -8,6 +8,12 @@ This program will make sure that the camera will record the video's when there i
 
 ### why owncloud
 
+Owncloud is a file-sharing system. You can retrieve your files from here. I use Owncloud because it is a simple and fast system. It would not have been easy to get the USB stick out of the Raspberry Pi if it is in the bird box with maybe birds in it.
+
+### Wifi network
+
+The use of WiFi has a number of advantages. You can connect wirelessly to a network. Because we do not always want to remove the USB stick from the bird's nest and do not want to connect a network cable, WiFi is the best option, you can simply connect to the WiFi and then delete all files via owncloud.
+
 # Script
 
 For the installation you can choose the easy version or the step by step version. The easy version uses a bash script that automatically installs the remaining software. For example, you only have to do a few small adjustments yourself on the command line. For the step by step version you have to do everything yourself on the command line.

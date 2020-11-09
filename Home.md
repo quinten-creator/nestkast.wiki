@@ -36,13 +36,13 @@ the program starts the camera by the pir sensor. if it is triggered, the camera 
 
 ## file sharing 
 
-we use file sharing and owncloud so you can easily view and download your files from your hotspot. you can also easily add other users and choose what they can do with the videos.
+### why owncloud
 
-## Wifi network
+Owncloud is a file-sharing system. You can retrieve your files from here. I use Owncloud because it is a simple and fast system. It would not have been easy to get the USB stick out of the Raspberry Pi if it is in the bird box with maybe birds in it.
 
-by using a wifi hotspot, you can easily add multiple devices to the Raspberry pi network
+### Wifi network
 
-
+The use of WiFi has a number of advantages. You can connect wirelessly to a network. Because we do not always want to remove the USB stick from the bird's nest and do not want to connect a network cable, WiFi is the best option, you can simply connect to the WiFi and then delete all files via owncloud.
 
 ## Script
 

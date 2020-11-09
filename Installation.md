@@ -1,6 +1,12 @@
 # program
 
-uitleggen van het programma zelf 
+The program is called birdhouse.py. You can find it in the folder birdhouse.
+
+This program will make sure that the camera will record the video's when there is a bird in the bird house. There will be a video recording of 5 minutes, and then a new recording will start. When the bird leaves the bird house, the video will immediately stop recording. The previous video will then be saved to the USB stick.
+
+# file sharing
+
+### why owncloud
 
 # Script
 

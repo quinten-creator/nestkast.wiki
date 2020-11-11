@@ -69,6 +69,20 @@ the HC-SR501 has been used to detect if a bird is inside the birdhouse.
 
 ### calculating operation time 
 
+the consumption of the Raspberry pi 4 = 3.4W.
+It consumes 24 hours a day, 7 days a week.
+
+### Calculations Battery: 
+
+3.4w x 24 hours = 81.6 Wh 
+Because power (watt) = voltage (V) times current (A), you need 81.6/12 = 6.8 Ah per day with a 12 volt battery. 
+
+Suppose you want to bridge two days. Then you need a 12 volt battery of at least 2 times 6.8 = 13.6 Ah. Because a lead-acid battery should never be completely discharged, but up to 50% on average, you certainly need a battery of 30Ah.
+
+### Calculations solar panels: 
+
+If there is 4 hours (full light) of sunshine again after 2 days, the battery needs to be refilled completely during these 4 hours to be able to bridge the next two sunless days. Per two days we use 2 times 81.6 = 163.2 Wh, so the capacity of the solar panel should be 163.2 Wh / 4 hours = 40.8 Watt. Because the capacity of panels is always specified based on the theoretically achievable power, we choose solar panels with a little more power.
+
 
 
 [return to homepage](https://github.com/quinten-creator/nestkast/wiki)

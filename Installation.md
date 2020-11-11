@@ -111,6 +111,14 @@ add this line above 'installed => true:
 $ 'files_external_allow_create_new_local' => 'true',
 save and exit the file
 
-(![owncloudconfig](https://user-images.githubusercontent.com/61277904/98871069-99331480-2474-11eb-8d42-93a21e212f51.png))
+![owncloudconfig](https://user-images.githubusercontent.com/61277904/98871069-99331480-2474-11eb-8d42-93a21e212f51.png)
 
+go back to the owncloud website
 
+go to settings and select storragelimit
+then Turn on external storage
+press add storage en select local
+then typ by configuration /mnt/USBdrive
+
+### step 8
+you're done

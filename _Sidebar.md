@@ -6,4 +6,4 @@
 - [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)
   - [program](https://github.com/quinten-creator/nestkast/wiki/Installation#program)
   - [script](https://github.com/quinten-creator/nestkast/wiki/Installation#script)
-    
+    - [easy way](https://github.com/quinten-creator/nestkast/wiki/Installation#easy-way)

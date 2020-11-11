@@ -37,6 +37,7 @@ For the installation you can choose the easy version or the step by step version
 # now choose whether you want to do the easy installation or the step by step installation
 
 - [easy way](https://github.com/quinten-creator/nestkast/wiki/Installation#easy-way)
+- [step by step](https://github.com/quinten-creator/nestkast/wiki/Installation#step-by-step)
 
 # easy way
 

@@ -110,5 +110,5 @@ $ sudo nano config.php
 add this line above 'installed => true:
 $ 'files_external_allow_create_new_local' => 'true',
 save and exit the file
-
+![](![owncloudconfig](https://user-images.githubusercontent.com/61277904/98871069-99331480-2474-11eb-8d42-93a21e212f51.png))
 

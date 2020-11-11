@@ -1,6 +1,6 @@
 # program
 
-The program is called birdhouse.py. You can find it in the folder birdhouse.
+The program is called Cameratest.py. You can find it in the folder birdhouseinstalling.
 
 This program will make sure that the camera will record the video's when there is a bird in the bird house. There will be a video recording of 5 minutes, and then a new recording will start. When the bird leaves the bird house, the video will immediately stop recording. The previous video will then be saved to the USB stick.
 
@@ -34,13 +34,81 @@ If you want to create your own wireless access point, you can follow this tutori
 
 For the installation you can choose the easy version or the step by step version. The easy version uses a bash script that automatically installs the remaining software. For example, you only have to do a few small adjustments yourself on the command line. For the step by step version you have to do everything yourself on the command line.
 
-# step 1: Install Raspberry pi OS on SD card
+# now choose whether you want to do the easy installation or the step by step installation
 
-To flash the downloaded image onto your SD card we're going use Etcher, a simple, cross-platform SD card writer and validator. Once you have Etcher installed, start it up. To give Etcher access to your SD card, your system may prompt you to grant administrative privileges.
+!!link naar de verschillende versie's zetten
 
-To create a bootable balenaOS SD card, follow these steps:
+## easy way
 
-1.  Click Select image and find your Raspberry Pi OS image file.
-2.  If you haven't already done so, insert your SD card into your computer. Etcher will automatically detect it. If you have more than one SD card inserted, you will need to select the appropriate one.
-3.  Click the Flash! button.
+### step 1
+
+info legend $ means a line of code
+
+clone the repo:
+$ wget ... 
+
+unzip:
+$ unzip birdhouseinstalling.zip
+
+### step 2
+
+if you want to use the default hotspot SSID and password got to step 3 (default SSID:RPI-WIFI,password: 123456789)
+to change the SSID and password follow the next step
+
+go to pi-ap:
+$ cd birdhouseinstalling/pi-ap
+
+edit varriables.sh:
+$sudo nano variables.sh
+
+edit line 31 & 33
+
+line 31:
+change SSIDNAME='RPI-WIFI' to what you want example SSIDNAME='wildlifecamera'
+
+line 33:
+change APWPA2PASSWD='123456789' to what you want example APWPA2PASSWD='wildlifecamera'
+
+go back to home
+$ cd
+
+### step 3
+run the installer
+
+chanche the working directory to birdhouseinstalling
+$ cd birdhouseinstalling
+
+set execute permission on your script
+$ sudo chmod 755 install.sh
+
+to run your script
+$ sudo ./install.sh
+
+the script will install all programs and librairies
+
+when you see the blue screen
+You need to select yes and press enter to make the hotspot.
+
+When the script is done the Rpi will reboot
+
+### step 4
+
+Now search for available WiFi networks and connect to the Raspberry Pi (default SSID: Rpi-WiFi, password: 123456789)
+
+### step 5
+
+Go to http://192.168.0.1/html/owncloud, choose your username, password then press storage and database and select database = SQLite and press finish setup
+
+### step 6
+
+go back to the terminal
+
+edit the config.php file
+$ cd /var/www/html/owncloud/config
+$ sudo nano config.php
+
+add this line above 'installed => true:
+$ 'files_external_allow_create_new_local' => 'true',
+save and exit the file
+
 

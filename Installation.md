@@ -36,9 +36,9 @@ For the installation you can choose the easy version or the step by step version
 
 # now choose whether you want to do the easy installation or the step by step installation
 
-!!link naar de verschillende versie's zetten
+- [easy way](https://github.com/quinten-creator/nestkast/wiki/Installation#easy-way)
 
-## easy way
+# easy way
 
 ### step 1
 
@@ -122,3 +122,209 @@ then typ by configuration /mnt/USBdrive
 
 ### step 8
 you're done
+
+# step by step 
+
+step by step instructions
+Open the Raspberry Pi Terminal or use Putty. SSH using Windows
+
+## Step 1: update & upgrade
+sudo apt-get update
+sudo apt-get upgrade -y
+
+## Step 2: Install all necessary packages
+install python 3
+
+sudo apt install python3-pip
+install apache2, sqlite and php
+
+sudo apt-get install apache2 sqlite -y
+sudo apt-get install php7.3 php7.3-gd php7.3-sqlite3 php7.3-curl libapache2-mod-php -y
+sudo apt-get install php php-gd php-sqlite3 php-curl libapache2-mod-php -y
+sudo apt-get install smbclient -y
+sudo apt install -y apache2 mariadb-server libapache2-mod-php7.3 php7.3-gd php7.3-json php7.3-mysql php7.3-curl php7.3-intl php7.3-mcrypt php-imagick php7.3-zip php7.3-xml php7.3-mbstring
+sudo apt-get install php-mysql php-mbstring php-gettext php-intl php-redis php-imagick php-igbinary php-gmp php-curl php-gd php-zip php-imap php-ldap php-bz2 php-phpseclib php-xml -y
+sudo a2enmod rewrite
+
+### Install mariadb server & client
+
+sudo apt install mariadb-server mariadb-client -y
+
+### install python camera & mp4BOX
+
+sudo apt install python3-picamera -y
+sudo apt install gpac -y
+
+### Install for hotspot
+
+sudo apt install hostapd -y
+sudo apt install dnsmasq -y
+sudo DEBIAN_FRONTEND=noninteractive apt install -y netfilter-persistent iptables-persistent
+
+### Install gpiozero
+
+sudo apt install python3-gpiozero
+sudo apt install python-gpiozero
+sudo pip3 install gpiozero
+sudo pip install gpiozero
+
+## Step 3: remove default html page
+
+cd /var/www/html
+sudo rm index.html
+sudo chown -R www-data:www-data /var/www/
+
+## Step 4: Write the python program
+
+cd 
+nano cameratest.py
+
+### then copy/paste the program
+
+from picamera import PiCamera
+from gpiozero import MotionSensor
+from time import sleep
+
+import time
+import os
+
+camera = PiCamera()
+pir = MotionSensor(4)
+teller = 0
+recording = 0
+
+#usb mount
+os.system("sudo mount /dev/sda1 /mnt/USBdrive/")
+print("USB mounted")
+sleep(3)
+while True:
+	if pir.motion_detected and recording == 0:
+		recording = 1
+		now = time.strftime("%d_%m_%y_%H_%M_%S")
+		camera.start_recording('/mnt/USBdrive/movie' + now + '.h264')
+		print('recording')
+	if pir.motion_detected == False and recording == 1:
+		camera.stop_recording()
+		print("stop record")
+		recording = 0
+	sleep(1)
+	teller = teller + 1
+	if teller >= 300 and recording == 1 :
+		camera.stop_recording()
+		now = time.strftime("%d_%m_%y_%H_%M_%S")
+		camera.start_recording('/mnt/USBdrive/movie' + now +'.h264')
+		print('switch record')
+		teller = 0
+### save and exit the program
+
+## step 5: autostart the python program
+
+sudo nano /lib/systemd/system/startcamera.service
+
+### add in the following text
+
+[Unit]
+ Description=My Sample Service
+ After=multi-user.target
+
+ [Service]
+ Type=idle
+ ExecStart=/usr/bin/python /home/pi/camera_PIR_mp4.py
+
+ [Install]
+ WantedBy=multi-user.target
+
+### You should save and exit the nano editor. In order to store the script’s text output in a log file you can change the ExecStart line to:
+
+ExecStart=/usr/bin/python /home/pi/camera_PIR_mp4.py > /home/pi/camera_PIR_mp4.log 2>&1
+
+### The permission on the unit file needs to be set to 644 :
+
+sudo chmod 644 /lib/systemd/system/startcamera.service
+
+### Now the unit file has been defined we can tell systemd to start it during the boot sequence :
+
+sudo systemctl daemon-reload
+sudo systemctl enable startcamera.service
+
+### Make the log file
+
+cd
+nano camera_PIR_mp4.log
+
+### save the empty file and exit.
+
+## Step 6: download & unzip owncloud
+
+sudo wget https://download.owncloud.org/community/owncloud-complete-20200731.zip
+sudo mv owncloud-complete-20200731.zip /var/www/html
+cd /var/www/html
+sudo unzip -q owncloud-complete-20200731.zip
+cd owncloud
+sudo mkdir data
+sudo chown www-data:www-data /var/www/html/owncloud/data
+sudo chmod 750 /var/www/html/owncloud/data
+cd
+
+## step 7: install the wifi hotspot
+
+### To install the hotspot you need to copy this git repositry.
+
+git clone https://github.com/f1linux/pi-ap
+
+### Change working path to:
+
+cd pi-ap
+
+### because we need a hotspot without internet we need to edit the install.sh file a bit.
+
+sudo nano install.sh
+
+### edit eth0 to wlan0
+
+### save and exit
+
+sudo nano variables.sh
+
+### Edit default values in "variables.sh" file. Although pi-ap will probably "just-work" without changing anything (assuming you're not using same subnet as the Pi's 192.168.0.0/28 used to assign AP clients IPs). I really suggest you change at least the SSID & APWPASSWD variables:
+
+### save and exit
+### now install the hotspot
+
+cd /pi-ap
+sudo chmod 755 install.sh
+
+#### To run your script, enter:
+sudo ./install.sh
+
+### Press enter to make the hotspot.
+### When the script is done the Rpi will reboot
+
+## Step 8: setup of Owncloud
+
+### Now search for available WiFi networks and connect to the Raspberry Pi.
+
+### Go to http://192.168.0.1/html/owncloud, choose your username, passwordand and press then on storage & database, choose then the database = SQLite and press finish setup
+
+### Go back to terminal:
+
+### edit the config.php file
+ cd /var/www/html/owncloud/config
+ sudo nano config.php
+
+### add this line above 'installed => true:
+ 'files_external_allow_create_new_local' => 'true',
+### save and exit the file
+
+### go back to the owncloud website
+
+### go to settings and select storragelimit then Turn on external storage press add storage en select local then typ by configuration /mnt/USBdrive
+
+## step 9
+
+### you're done
+
+[return to homepage](https://github.com/quinten-creator/nestkast/wiki)
+
+
+

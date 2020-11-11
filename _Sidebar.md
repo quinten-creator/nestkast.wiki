@@ -6,4 +6,4 @@
 - [installation](https://github.com/quinten-creator/nestkast/wiki/Installation)
   - [program](https://github.com/quinten-creator/nestkast/wiki/Installation#program)
   - [script](https://github.com/quinten-creator/nestkast/wiki/Installation#script)
-    - [getting started](https://github.com/quinten-creator/nestkast/wiki/Installation#step-1-install-raspberry-pi-os-on-sd-card)
+    

@@ -36,8 +36,7 @@ this comes to a total of 91.35 EURO
 ## USB stick and Micro SD card
 
 USB stick 32GB cost 12.90
-[link to buy](https://www.bol.com/nl/p/sandisk-cruzer-fit-32-gb-usb-2-0-a-usb-stick/9000000012456191/?bltgh=sBCR3WsFf2rHGcssSgtK7Q.qcwLOcKBI-
-v2enOlT1tBAg_0_45.47.ProductTitle)
+[link to buy](https://www.bol.com/nl/p/sandisk-cruzer-fit-32-gb-usb-2-0-a-usb-stick/9000000012456191/?bltgh=sBCR3WsFf2rHGcssSgtK7Q.qcwLOcKBI-v2enOlT1tBAg_0_45.47.ProductTitle)
 
 Micro SD card cost 7.99 EURO
 [link to buy](https://www.bol.com/nl/p/sandisk-ultra-micro-sdhc-16gb-uhsi-a1-met-adapter/9200000080737259/?bltgh=nVwF-v6wKftmMd-UoxlPBQ.m8isA72S5lLyN8wcOXhAAQ_0_16.17.ProductTitle)

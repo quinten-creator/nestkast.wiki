@@ -325,6 +325,8 @@ sudo ./install.sh
 
 ### you're done
 
+### bron script: Lander-creator/raspberry-pi-bird-camera
+
 [return to homepage](https://github.com/quinten-creator/nestkast/wiki)
 
 

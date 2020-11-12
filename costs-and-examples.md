@@ -11,12 +11,16 @@ To build the birdhouse yourself you will need the following material. 10 - 12 mm
 ## lets start with the power system:
 
 solar panel cost 119.95 EURO
+[link to buy](https://www.solarpowersupply.be/120-watt-zonnepaneel-monocrystalline?utm_campaign=shopping&utm_content=&utm_source=google&utm_medium=cpc&utm_term=&gclid=Cj0KCQjw8rT8BRCbARIsALWiOvTsoAT_2e2aYNumTDVX_TCkn0tz_mTDvNJcwVU3UQF49H7dsCRPWUcaAkicEALw_wcB)
 
 the battery cost 53.70 EURO
+[link to buy](https://www.ebay.com/itm/Mighty-Max-12V-35Ah-U1-UPS-Battery-Replaces-30Ah-Yuasa-NPC30-12-NPC-30-12/191117520159?hash=item2c7f7ded1f:g:h3cAAOSwXi1dem6L )
 
 the charche regulator cost 10.53 EURO
+[link to buy](https://www.hlhv.nl/Webwinkel-Product-253475984/6V-12V-5A-10A-Solar-Controller-PWM-Charge-Regulator-With-Intelligent-LED-Indicator.html)
 
 the step down regulator cost 5.12 euro
+[link to buy](https://www.banggood.com/5pcs-DC-DC-5V-3A-Power-Supply-Module-Buck-Step-Down-Regulator-Module-24V-12V-9V-To-5V-Fixed-Output-p-1198421.html?p=6M18014358398201604L&cur_warehouse=CN )
 
 this comes to a total of 189.3 EURO
 
@@ -59,4 +63,4 @@ electric box waterproof cost 65.99 EURO
 
 this comes to a total of 129.77 EURO
 
-### the toatal cost of this ptoject is 431.31 EURO
+### the total cost for this project is 431.31 EURO

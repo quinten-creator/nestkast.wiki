@@ -11,3 +11,4 @@
   - [script](https://github.com/quinten-creator/nestkast/wiki/Installation#script)
     - [easy way](https://github.com/quinten-creator/nestkast/wiki/Installation#easy-way)
     - [step by step](https://github.com/quinten-creator/nestkast/wiki/Installation#step-by-step)
+- [costs](https://github.com/quinten-creator/nestkast/wiki/costs)
